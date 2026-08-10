@@ -4,9 +4,240 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>stoner</title>
- <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web Personal</title>
+    <!-- Iconos para Redes Sociales y Reacciones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Capa superpuesta para asegurar legibilidad sobre la foto de fondo -->
+    <div class="overlay"></div>
+
+    <div class="main-container">
+
+        <!-- SECCIÓN: Biografía Personal -->
+        <header class="card bio-section">
+            <h1 class="title">¡Hola! Bienvenido a mi sitio web</h1>
+            <div class="bio-content">
+                <p><strong>Sobre mí:</strong> Escribe aquí tu biografía personal. Cuéntale al mundo quién eres, tus pasiones, proyectos y lo que compartes en este espacio.</p>
+            </div>
+
+            <!-- Botones de Redes Sociales -->
+            <div class="social-buttons">
+                <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+                <a href="https://facebook.com" target="_blank" class="social-btn facebook">
+                    <i class="fab fa-facebook-f"></i> Facebook
+                </a>
+                <a href="https://tiktok.com" target="_blank" class="social-btn tiktok">
+                    <i class="fab fa-tiktok"></i> TikTok
+                </a>
+            </div>
+        </header>
+
+        <!-- SECCIÓN: Tarjeta con Giro de 180° (Foto / Video) -->
+        <section class="card media-flip-section">
+            <h2>Galería Interactiva (Pasa el cursor para girar 180°)</h2>
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <!-- Cara Frontal: Foto -->
+                    <div class="flip-card-front">
+                        <img src="tu-foto.jpg" alt="Foto principal" class="media-content">
+                        <div class="card-tag">Foto (Frente)</div>
+                    </div>
+                    <!-- Cara Trasera: Video de 20s -->
+                    <div class="flip-card-back">
+                        <video class="media-content" controls autoplay loop muted>
+                            <source src="tu-video.mp4" type="video/mp4">
+                            Tu navegador no soporta videos HTML5.
+                        </video>
+                        <div class="card-tag">Video 20s (Reverso)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: Subida de Archivos  -->
+        <section class="card upload-section">
+            <h2>Subir Contenido Privado</h2>
+            <form action="#" method="post" enctype="multipart/form-data" class="upload-form">
+                <div class="form-group">
+                    <label for="private-photo"><i class="fas fa-image"></i> Seleccionar Foto Privada:</label>
+                    <input type="file" id="private-photo" name="private-photo" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label for="private-video"><i class="fas fa-video"></i> Seleccionar Video Privado (Máx 20s):</label>
+                    <input type="file" id="private-video" name="private-video" accept="video/*">
+                </div>
+                <button type="submit" class="submit-btn">Guardar Privado</button>
+            </form>
+        </section>
+
+        <!-- SECCIÓN: Reacciones Multilingües y Comentarios -->
+        <section class="card interactions-section">
+            <h2>Reacciona y Comenta</h2>
+
+            <!-- Reacciones con Traducciones Multilingües -->
+            <div class="reactions-container">
+                <button class="reaction-btn">
+                    ❤️ <span class="lang-es">Me gusta</span> / <span class="lang-en">Like</span> / <span class="lang-fr">J'aime</span>
+                </button>
+                <button class="reaction-btn">
+                    🔥 <span class="lang-es">Increíble</span> / <span class="lang-en">Awesome</span> / <span class="lang-pt">Incrível</span>
+                </button>
+                <button class="reaction-btn">
+                    👏 <span class="lang-es">Bravo</span> / <span class="lang-en">Applaud</span> / <span class="lang-it">Bravissimo</span>
+                </button>
+            </div>
+
+            <!-- Formulario de Comentarios -->
+            <form action="#" method="post" class="comment-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Tu nombre..." required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="4" placeholder="Deja tu comentario aquí..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Publicar Comentario</button>
+            </form>
+        </section>
+
+        <!-- PIE DE PÁGINA: Hora/Fecha y Derechos -->
+        <footer class="card footer-section">
+            <div class="datetime-box">
+                <p><i class="fas fa-calendar-alt"></i> Fecha: <time datetime="2026-08-10">10 de Agosto de 2026</time></p>
+                <p><i class="fas fa-clock"></i> Hora local: <time>15:00 hrs</time></p>
+            </div>
+            <p class="copyright">&copy; 2026 Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Sitio Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado / Botones de Navegación Principal y Redes Sociales -->
+  <header class="header">
+    <nav class="nav-links">
+      <a href="#inicio" class="btn-nav">Inicio</a>
+      <a href="#galeria" class="btn-nav">Galería</a>
+      <a href="#biografia" class="btn-nav">Biografía</a>
+      <a href="#saludos" class="btn-nav">Envíame tu Saludo</a>
+      <a href="#comentarios" class="btn-nav">Comentarios</a>
+    </nav>
+    <div class="social-links">
+      <a href="https://wa.me/573228608397" target="_blank" class="btn-social whatsapp">WhatsApp</a>
+      <a href="https://instagram.com" target="_blank" class="btn-social instagram">Instagram</a>
+      <a href="https://facebook.com" target="_blank" class="btn-social facebook">Facebook</a>
+      <a href="https://tiktok.com" target="_blank" class="btn-social tiktok">TikTok</a>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <!-- Sección Biografía Personal -->
+    <section id="biografia" class="card">
+      <h2>Biografía Personal</h2>
+      <div class="bio-content">
+        <p>¡Hola! Bienvenido a mi sitio web oficial. Aquí comparto mi contenido, fotos, videos y actualizaciones. Me apasiona crear y conectar con personas de todo el mundo. ¡Explora mi sitio y déjame un mensaje!</p>
+      </div>
+    </section>
+
+    <!-- Sección Tarjeta 3D con Giro 180° (Foto por una cara, Video corto por la otra) -->
+    <section id="galeria" class="card">
+      <h2>Mi Contenido Interactivo (Pasa el cursor)</h2>
+      <p class="subtitle">Pasa el cursor o toca la tarjeta para girarla 180° y ver el video de 20 segundos.</p>
+      
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <!-- Cara Frontal (Archivo 20 - Foto) -->
+          <div class="flip-card-front">
+            <img src="20.jpg" alt="Foto principal">
+          </div>
+          <!-- Cara Trasera (Archivo 30 - Video) -->
+          <div class="flip-card-back">
+            <video autoplay loop muted playsinline>
+              <source src="30.mp4" type="video/mp4">
+              Tu navegador no soporta videos en HTML5.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección para Subir Fotos, Imágenes o Videos de Saludos -->
+    <section id="saludos" class="card">
+      <h2>¿Desde dónde me saludas?</h2>
+      <p>¡Sube una foto, imagen o video corto saludándome y cuéntame desde qué parte del mundo me ves!</p>
+      <form class="upload-form" action="#" method="post" enctype="multipart/form-data">
+        <label for="ubicacion">¿De qué lugar me saludas?</label>
+        <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: Bogotá, Colombia" required>
+
+        <label for="archivo-saludo">Selecciona una imagen, foto o video:</label>
+        <input type="file" id="archivo-saludo" name="archivo-saludo" accept="image/*,video/*" required>
+
+        <button type="submit" class="btn-submit">Enviar Saludo</button>
+      </form>
+    </section>
+
+    <!-- Sección de Comentarios y Reacciones Multilenguaje -->
+    <section id="comentarios" class="card">
+      <h2>Comentarios y Reacciones</h2>
+      
+      <!-- Reacciones Traducidas a Varios Idiomas -->
+      <div class="reactions-container">
+        <h3>Reacciona a mi contenido:</h3>
+        <div class="reactions-grid">
+          <button class="btn-reaction" title="Me Gusta">❤️ Like / Me gusta / J'aime / 好き</button>
+          <button class="btn-reaction" title="Me Encanta">🔥 Awesome / Increíble / Genial / 素晴らしい</button>
+          <button class="btn-reaction" title="Saludos">👋 Greetings / Saludos / Salutations / 挨拶</button>
+          <button class="btn-reaction" title="Abrazos">🤗 Hugs / Abrazos / Câlins / 抱擁</button>
+        </div>
+      </div>
+
+      <!-- Formulario de Comentarios -->
+      <form class="comment-form" action="#" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre..." required>
+
+        <label for="comentario">Comentario / Comment / Commentaire:</label>
+        <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe tu comentario aquí..." required></textarea>
+
+        <button type="submit" class="btn-submit">Publicar Comentario</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Pie de Página con Fecha y Hora de la Localidad -->
+  <footer class="footer">
+    <p>&copy; 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+    <div class="time-widget">
+      <!-- Muestra de hora y fecha local actualizada -->
+      <span>📅 Lunes, 10 de Agosto de 2026</span> | 
+      <span>⏰ 04:16 PM (Hora Local)</span>
+    </div>
+  </footer>
+
 </body>
 </html>
